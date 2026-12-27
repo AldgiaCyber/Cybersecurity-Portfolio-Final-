@@ -114,7 +114,8 @@ Effectiveness of AI within an SOC environment
 
 ### Currently Pursuing
 * CompTIA Security+
-* CompTIA Network+
+* CompTIA CySA+
+* CCNA
 
 ## Skills & Tools
 
@@ -226,3 +227,19 @@ Effectiveness of AI within an SOC environment
 * **Cryptographic Application:** Successfully transitioned theoretical knowledge of hashing into a functional security tool.
 * **Software Development Lifecycle (SDLC):** Practiced secure coding principles by implementing safe file handling and input validation.
 * **UI/UX for Security:** Focused on making complex security tasks—like checksum verification—accessible through an intuitive interface.
+
+## 5. Business Continuity Alerting & Deduplication Automation
+
+**Overview:** Designed and deployed automated Microsoft Power Automate workflows to streamline Business Continuity Asset (BCA) alert monitoring and eliminate duplicate notifications for Data Operations.
+
+* **Tools:** `Microsoft Power Automate`
+* **Key Features:**
+  * **Scheduled Alert Monitoring:** Queries the dedicated BCA alert folder at set intervals and posts active alert counts to Microsoft Teams to ensure timely review across shifts.
+  * **Asset-Tag Deduplication:** Parses incoming alert emails, compares unique asset tags against existing folder entries, and automatically filters out duplicates to keep the queue clean.
+  * **SOAR-Style Workflow Logic:** Uses expression-based conditions and staged testing to handle Outlook connector limits reliably without manual inbox triage.
+
+**What I Learned:**
+
+* **Reducing Alert Fatigue:** Deduplicating alerts by unique identifiers (like asset tags) keeps incident queues actionable a core principle in both Data Operations and Security Operations Centers (SOC).
+* **Working Within Connector Constraints:** Navigating Outlook item-retrieval limits reinforced the importance of defensive expression logic and safe testing before enabling automated deletion actions.
+* **Bridging Detection and Response:** Connecting automated email alerts to real-time Teams notifications closes the gap between system alerting and human action, directly supporting the Availability pillar of the CIA triad.
